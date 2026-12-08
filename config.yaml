@@ -147,7 +147,7 @@ render:
     caption_enabled: true
     caption_top: 380           # 分镜描述距顶部像素（避开快手顶部 UI 与右上角水印）
     caption_size: 88
-    watermark_enabled: true
+    watermark_enabled: false
     watermark_text: "短剧小当家"
     watermark_size: 40
     watermark_opacity: 0.55
